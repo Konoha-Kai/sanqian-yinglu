@@ -13,6 +13,7 @@ sys.path.insert(0, str(ROOT / 'engine'))
 from analyse_color import DEFAULT, analyze
 from cooldown_tracks import scan
 from report_data import make_round
+from review_packet import write_packet
 
 
 def read_json(path):
@@ -33,14 +34,21 @@ def build(video, specs, output, auto_hud):
         if examples:
             timer_path = output / f'round-{number}' / 'timers.json'
             timer_path.write_text(json.dumps(timers, ensure_ascii=False, indent=2), encoding='utf-8')
+        write_packet(output / f'round-{number}', data, timers)
         rounds.append(make_round(data, options, number, timers))
+    write_report(rounds, output, video)
+
+
+def write_report(rounds, output, video=None):
+    """The example ships readings only. A regular report also has a local video."""
+    output.mkdir(parents=True, exist_ok=True)
     data_json = json.dumps(rounds, ensure_ascii=False, allow_nan=False)
     frontend = ROOT / 'frontend'
     for asset in frontend.iterdir():
         if asset.suffix in {'.js', '.css'}:
             shutil.copy2(asset, output)
     playback = output / 'replay.mp4'
-    if video != playback:
+    if video is not None and video != playback:
         shutil.copy2(video, playback)
     (output / 'review-data.json').write_text(data_json, encoding='utf-8')
     template = (frontend / 'review-template.html').read_text(encoding='utf-8')

@@ -1,0 +1,15 @@
+.example #game-tree {--a:#ff948a;--b:#6bc8ff}
+.example .hp-a {--key:#ff948a}
+.example .hp-b {--key:#6bc8ff}
+.example .legend :is(.timer,.cool,.grey){display:none}
+.example .track-mark.color {top:22px;height:5px;min-width:5px}
+#samples input {width:100%;display:block;margin:16px 0;accent-color:#6bc8ff}
+#samples .meters {display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-top:9px}
+#samples .meters div {display:flex;align-items:center;justify-content:space-between;gap:4px;flex-wrap:wrap;background:#202e3c;border-radius:4px;padding:6px;font-variant-numeric:tabular-nums}
+#samples .meters strong {font-size:13px}
+#samples .meters div:nth-child(-n+4) strong {color:#ff948a}
+#samples .meters div:nth-child(n+5) strong {color:#6bc8ff}
+#samples nav {margin-bottom:0}
+.example .calculation {margin-top:20px}
+.example .calculation strong {color:#98e4c8}
+.example .calculation p {margin:6px 0 10px}

@@ -1,8 +1,8 @@
 """Synthetic checks for ROI isolation and colour-state failure boundaries."""
 import unittest
 import numpy as np
-from analyse_color import DEFAULT,measure,state,median
-from refine_onsets import locate_step,group_chains
+from engine.analyse_color import DEFAULT,measure,state,median
+from engine.refine_onsets import locate_step,group_chains
 
 class ColorTests(unittest.TestCase):
  def test_health_fill(self):

@@ -30,7 +30,7 @@
       }
     }
     append(markerDetail, 'small', action.origin);
-    const link = append(markerDetail, 'button', '回看此处');
+    const link = append(markerDetail, 'button', currentRound.example ? '查看此刻读数' : '回看此处');
     link.type = 'button';
     link.onclick = () => gotoVideo(action.time);
   }
@@ -95,7 +95,8 @@
     for (let t = Math.ceil(tracks.start / 5) * 5; t < tracks.end; t += 5) {
       context.fillText(`${t}s`, x(t) - 8, bottom + 20);
     }
-    for (const [side, color] of [['A', '#56d0e0'], ['B', '#ffb078']]) {
+    for (const side of ['A', 'B']) {
+      const color = getComputedStyle(document.querySelector('#hp-' + side.toLowerCase() + '-label')).getPropertyValue('--key');
       context.beginPath();
       context.strokeStyle = color;
       context.lineWidth = 2;

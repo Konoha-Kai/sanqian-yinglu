@@ -1,0 +1,899 @@
+{
+  "unit": "原片秒数，A 左表盘，B 右表盘。drop 表示填充比例减少量。",
+  "range": [
+    97,
+    142
+  ],
+  "slots": {
+    "A": [
+      "替身",
+      "秘卷",
+      "一技能",
+      "二技能"
+    ],
+    "B": [
+      "一技能",
+      "二技能",
+      "秘卷",
+      "替身",
+      "通灵"
+    ]
+  },
+  "actions": [
+    {
+      "eventId": "C002",
+      "time": 98.304,
+      "side": "A",
+      "slot": "秘卷",
+      "kind": "图标形态变化 / 子阶段候选",
+      "outgoingIds": [],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C003",
+      "time": 98.304,
+      "side": "A",
+      "slot": "一技能",
+      "kind": "图标形态变化 / 子阶段候选",
+      "outgoingIds": [],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C004",
+      "time": 98.304,
+      "side": "A",
+      "slot": "二技能",
+      "kind": "图标形态变化 / 子阶段候选",
+      "outgoingIds": [],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C005",
+      "time": 98.304,
+      "side": "B",
+      "slot": "一技能",
+      "kind": "使用样式变化",
+      "outgoingIds": [],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C006",
+      "time": 98.304,
+      "side": "B",
+      "slot": "二技能",
+      "kind": "图标形态变化 / 子阶段候选",
+      "outgoingIds": [],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C008",
+      "time": 98.304,
+      "side": "B",
+      "slot": "通灵",
+      "kind": "使用样式变化",
+      "outgoingIds": [],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C009",
+      "time": 99.852,
+      "side": "B",
+      "slot": "二技能",
+      "kind": "使用样式变化",
+      "outgoingIds": [
+        "C011"
+      ],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C017",
+      "time": 105.748,
+      "side": "A",
+      "slot": "替身",
+      "kind": "替身资源线索",
+      "outgoingIds": [],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C021",
+      "time": 106.568,
+      "side": "B",
+      "slot": "秘卷",
+      "kind": "使用样式变化",
+      "outgoingIds": [],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C022",
+      "time": 106.812,
+      "side": "B",
+      "slot": "一技能",
+      "kind": "使用样式变化",
+      "outgoingIds": [],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C023",
+      "time": 106.812,
+      "side": "B",
+      "slot": "二技能",
+      "kind": "使用样式变化",
+      "outgoingIds": [],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C025",
+      "time": 106.893,
+      "side": "A",
+      "slot": "一技能",
+      "kind": "使用样式变化",
+      "outgoingIds": [],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C028",
+      "time": 108.372,
+      "side": "A",
+      "slot": "二技能",
+      "kind": "使用样式变化",
+      "outgoingIds": [
+        "C032"
+      ],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C039",
+      "time": 113.875,
+      "side": "B",
+      "slot": "二技能",
+      "kind": "使用样式变化",
+      "outgoingIds": [
+        "C040"
+      ],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C043",
+      "time": 114.606,
+      "side": "B",
+      "slot": "秘卷",
+      "kind": "使用样式变化",
+      "outgoingIds": [],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [
+        "C046"
+      ],
+      "truncated": false
+    },
+    {
+      "eventId": "C047",
+      "time": 116.733,
+      "side": "A",
+      "slot": "一技能",
+      "kind": "图标形态变化 / 子阶段候选",
+      "outgoingIds": [],
+      "closeOrderIds": [],
+      "incomingIds": [
+        "C052"
+      ],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C050",
+      "time": 116.897,
+      "side": "B",
+      "slot": "二技能",
+      "kind": "使用样式变化",
+      "outgoingIds": [
+        "C052"
+      ],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C053",
+      "time": 118.211,
+      "side": "B",
+      "slot": "一技能",
+      "kind": "图标形态变化 / 子阶段候选",
+      "outgoingIds": [],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C054",
+      "time": 118.211,
+      "side": "B",
+      "slot": "秘卷",
+      "kind": "使用样式变化",
+      "outgoingIds": [],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C055",
+      "time": 118.459,
+      "side": "B",
+      "slot": "一技能",
+      "kind": "使用样式变化",
+      "outgoingIds": [],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C059",
+      "time": 120.11,
+      "side": "A",
+      "slot": "二技能",
+      "kind": "图标形态变化 / 子阶段候选",
+      "outgoingIds": [],
+      "closeOrderIds": [],
+      "incomingIds": [
+        "C061"
+      ],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C064",
+      "time": 122.733,
+      "side": "A",
+      "slot": "替身",
+      "kind": "替身资源线索",
+      "outgoingIds": [],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C066",
+      "time": 123.629,
+      "side": "A",
+      "slot": "一技能",
+      "kind": "使用样式变化",
+      "outgoingIds": [],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C068",
+      "time": 126.169,
+      "side": "A",
+      "slot": "二技能",
+      "kind": "使用样式变化",
+      "outgoingIds": [],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C072",
+      "time": 127.894,
+      "side": "B",
+      "slot": "二技能",
+      "kind": "使用样式变化",
+      "outgoingIds": [],
+      "closeOrderIds": [],
+      "incomingIds": [
+        "C074"
+      ],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C073",
+      "time": 128.224,
+      "side": "A",
+      "slot": "秘卷",
+      "kind": "使用样式变化",
+      "outgoingIds": [],
+      "closeOrderIds": [
+        "C074"
+      ],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C076",
+      "time": 129.608,
+      "side": "B",
+      "slot": "秘卷",
+      "kind": "使用样式变化",
+      "outgoingIds": [],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C078",
+      "time": 130.43,
+      "side": "B",
+      "slot": "秘卷",
+      "kind": "使用样式变化",
+      "outgoingIds": [
+        "C079"
+      ],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C081",
+      "time": 133.39,
+      "side": "A",
+      "slot": "一技能",
+      "kind": "图标形态变化 / 子阶段候选",
+      "outgoingIds": [],
+      "closeOrderIds": [],
+      "incomingIds": [
+        "C085"
+      ],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C083",
+      "time": 133.632,
+      "side": "A",
+      "slot": "秘卷",
+      "kind": "使用样式变化",
+      "outgoingIds": [],
+      "closeOrderIds": [],
+      "incomingIds": [
+        "C085"
+      ],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C084",
+      "time": 133.632,
+      "side": "A",
+      "slot": "二技能",
+      "kind": "使用样式变化",
+      "outgoingIds": [],
+      "closeOrderIds": [],
+      "incomingIds": [
+        "C085"
+      ],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C089",
+      "time": 136.259,
+      "side": "B",
+      "slot": "一技能",
+      "kind": "图标形态变化 / 子阶段候选",
+      "outgoingIds": [],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C093",
+      "time": 136.592,
+      "side": "B",
+      "slot": "一技能",
+      "kind": "使用样式变化",
+      "outgoingIds": [
+        "C096"
+      ],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C094",
+      "time": 136.592,
+      "side": "B",
+      "slot": "秘卷",
+      "kind": "使用样式变化",
+      "outgoingIds": [
+        "C096"
+      ],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C099",
+      "time": 138.157,
+      "side": "B",
+      "slot": "一技能",
+      "kind": "使用样式变化",
+      "outgoingIds": [
+        "C103"
+      ],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C101",
+      "time": 138.729,
+      "side": "B",
+      "slot": "二技能",
+      "kind": "使用样式变化",
+      "outgoingIds": [
+        "C103"
+      ],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    },
+    {
+      "eventId": "C106",
+      "time": 140.03,
+      "side": "A",
+      "slot": "二技能",
+      "kind": "图标形态变化 / 子阶段候选",
+      "outgoingIds": [],
+      "closeOrderIds": [],
+      "incomingIds": [],
+      "continuationDamageIds": [],
+      "targetQualityIds": [],
+      "truncated": false
+    }
+  ],
+  "damage": [
+    {
+      "eventId": "C011",
+      "time": 100.613,
+      "end": 101.248,
+      "side": "A",
+      "drop": 0.092,
+      "candidateIds": [
+        "C009"
+      ],
+      "closeOrderIds": [],
+      "oppositeDamageIds": [],
+      "continuationIds": []
+    },
+    {
+      "eventId": "C015",
+      "time": 102.398,
+      "end": 103.539,
+      "side": "A",
+      "drop": 0.0593,
+      "candidateIds": [],
+      "closeOrderIds": [],
+      "oppositeDamageIds": [],
+      "continuationIds": []
+    },
+    {
+      "eventId": "C016",
+      "time": 105.288,
+      "end": 105.504,
+      "side": "A",
+      "drop": 0.0208,
+      "candidateIds": [],
+      "closeOrderIds": [],
+      "oppositeDamageIds": [],
+      "continuationIds": []
+    },
+    {
+      "eventId": "C032",
+      "time": 109.526,
+      "end": 110.271,
+      "side": "B",
+      "drop": 0.1027,
+      "candidateIds": [
+        "C028"
+      ],
+      "closeOrderIds": [],
+      "oppositeDamageIds": [],
+      "continuationIds": []
+    },
+    {
+      "eventId": "C038",
+      "time": 111.792,
+      "end": 112.648,
+      "side": "A",
+      "drop": 0.089,
+      "candidateIds": [],
+      "closeOrderIds": [],
+      "oppositeDamageIds": [],
+      "continuationIds": []
+    },
+    {
+      "eventId": "C040",
+      "time": 114.277,
+      "end": 115.42,
+      "side": "A",
+      "drop": 0.1751,
+      "candidateIds": [
+        "C039"
+      ],
+      "closeOrderIds": [],
+      "oppositeDamageIds": [],
+      "continuationIds": []
+    },
+    {
+      "eventId": "C052",
+      "time": 117.209,
+      "end": 118.87,
+      "side": "A",
+      "drop": 0.1988,
+      "candidateIds": [
+        "C050"
+      ],
+      "closeOrderIds": [],
+      "oppositeDamageIds": [],
+      "continuationIds": []
+    },
+    {
+      "eventId": "C061",
+      "time": 120.769,
+      "end": 120.933,
+      "side": "A",
+      "drop": 0.0178,
+      "candidateIds": [],
+      "closeOrderIds": [],
+      "oppositeDamageIds": [],
+      "continuationIds": []
+    },
+    {
+      "eventId": "C063",
+      "time": 121.752,
+      "end": 122.652,
+      "side": "A",
+      "drop": 0.0564,
+      "candidateIds": [],
+      "closeOrderIds": [],
+      "oppositeDamageIds": [],
+      "continuationIds": []
+    },
+    {
+      "eventId": "C074",
+      "time": 128.387,
+      "end": 128.797,
+      "side": "B",
+      "drop": 0.142,
+      "candidateIds": [],
+      "closeOrderIds": [
+        "C073"
+      ],
+      "oppositeDamageIds": [],
+      "continuationIds": []
+    },
+    {
+      "eventId": "C079",
+      "time": 131.766,
+      "end": 131.996,
+      "side": "A",
+      "drop": 0.0237,
+      "candidateIds": [
+        "C078"
+      ],
+      "closeOrderIds": [],
+      "oppositeDamageIds": [],
+      "continuationIds": []
+    },
+    {
+      "eventId": "C085",
+      "time": 133.814,
+      "end": 134.044,
+      "side": "A",
+      "drop": 0.0178,
+      "candidateIds": [],
+      "closeOrderIds": [],
+      "oppositeDamageIds": [],
+      "continuationIds": []
+    },
+    {
+      "eventId": "C088",
+      "time": 135.92,
+      "end": 136.096,
+      "side": "A",
+      "drop": 0.0178,
+      "candidateIds": [],
+      "closeOrderIds": [],
+      "oppositeDamageIds": [],
+      "continuationIds": []
+    },
+    {
+      "eventId": "C096",
+      "time": 137.87,
+      "end": 138.068,
+      "side": "A",
+      "drop": 0.0178,
+      "candidateIds": [
+        "C093",
+        "C094"
+      ],
+      "closeOrderIds": [],
+      "oppositeDamageIds": [],
+      "continuationIds": []
+    },
+    {
+      "eventId": "C103",
+      "time": 139.131,
+      "end": 140.03,
+      "side": "A",
+      "drop": 0.1246,
+      "candidateIds": [
+        "C099",
+        "C101"
+      ],
+      "closeOrderIds": [],
+      "oppositeDamageIds": [],
+      "continuationIds": []
+    }
+  ],
+  "timers": [],
+  "onsets": [
+    {
+      "id": "O01",
+      "start": 100.597,
+      "end": 103.539,
+      "victim": "A",
+      "damageEventIds": [
+        "C011",
+        "C015"
+      ],
+      "classification": "连续掉血支持的起手候选",
+      "priority": "优先复核"
+    },
+    {
+      "id": "O02",
+      "start": 105.255,
+      "end": 105.504,
+      "victim": "A",
+      "damageEventIds": [
+        "C016"
+      ],
+      "classification": "单次掉血，控制证据不足",
+      "priority": "普通复核"
+    },
+    {
+      "id": "O03",
+      "start": 109.526,
+      "end": 110.271,
+      "victim": "B",
+      "damageEventIds": [
+        "C032"
+      ],
+      "classification": "连续掉血支持的起手候选",
+      "priority": "优先复核"
+    },
+    {
+      "id": "O04",
+      "start": 111.825,
+      "end": 112.648,
+      "victim": "A",
+      "damageEventIds": [
+        "C038"
+      ],
+      "classification": "连续掉血支持的起手候选",
+      "priority": "优先复核"
+    },
+    {
+      "id": "O05",
+      "start": 114.277,
+      "end": 115.42,
+      "victim": "A",
+      "damageEventIds": [
+        "C040"
+      ],
+      "classification": "连续掉血支持的起手候选",
+      "priority": "优先复核"
+    },
+    {
+      "id": "O06",
+      "start": 117.142,
+      "end": 118.87,
+      "victim": "A",
+      "damageEventIds": [
+        "C052"
+      ],
+      "classification": "连续掉血支持的起手候选",
+      "priority": "优先复核"
+    },
+    {
+      "id": "O07",
+      "start": 120.687,
+      "end": 122.652,
+      "victim": "A",
+      "damageEventIds": [
+        "C061",
+        "C063"
+      ],
+      "classification": "连续掉血支持的起手候选",
+      "priority": "优先复核"
+    },
+    {
+      "id": "O08",
+      "start": 128.305,
+      "end": 128.797,
+      "victim": "B",
+      "damageEventIds": [
+        "C074"
+      ],
+      "classification": "连续掉血支持的起手候选",
+      "priority": "优先复核"
+    },
+    {
+      "id": "O09",
+      "start": 131.749,
+      "end": 131.996,
+      "victim": "A",
+      "damageEventIds": [
+        "C079"
+      ],
+      "classification": "单次掉血，控制证据不足",
+      "priority": "普通复核"
+    },
+    {
+      "id": "O10",
+      "start": 133.798,
+      "end": 134.044,
+      "victim": "A",
+      "damageEventIds": [
+        "C085"
+      ],
+      "classification": "单次掉血，控制证据不足",
+      "priority": "普通复核"
+    },
+    {
+      "id": "O11",
+      "start": 135.856,
+      "end": 136.096,
+      "victim": "A",
+      "damageEventIds": [
+        "C088"
+      ],
+      "classification": "单次掉血，控制证据不足",
+      "priority": "普通复核"
+    },
+    {
+      "id": "O12",
+      "start": 137.821,
+      "end": 140.03,
+      "victim": "A",
+      "damageEventIds": [
+        "C096",
+        "C103"
+      ],
+      "classification": "连续掉血支持的起手候选",
+      "priority": "优先复核"
+    }
+  ],
+  "warnings": [
+    {
+      "id": "C010",
+      "side": "B",
+      "start": 100.349,
+      "end": 100.597,
+      "label": "下降后快速恢复：遮挡 / 变色 / 回血待核"
+    },
+    {
+      "id": "C012",
+      "side": "B",
+      "start": 100.758,
+      "end": 100.758,
+      "label": "血条红色占比回升：回血 / 遮挡 / 阈值误差待核"
+    },
+    {
+      "id": "C031",
+      "side": "A",
+      "start": 109.526,
+      "end": 109.86,
+      "label": "下降后快速恢复：遮挡 / 变色 / 回血待核"
+    },
+    {
+      "id": "C035",
+      "side": "A",
+      "start": 110.107,
+      "end": 110.107,
+      "label": "血条红色占比回升：回血 / 遮挡 / 阈值误差待核"
+    },
+    {
+      "id": "C046",
+      "side": "A",
+      "start": 115.581,
+      "end": 115.581,
+      "label": "血条红色占比回升：回血 / 遮挡 / 阈值误差待核"
+    }
+  ]
+}

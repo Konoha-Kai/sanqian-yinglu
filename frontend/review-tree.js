@@ -111,7 +111,8 @@
         for (const node of nodes) node.setAttribute('aria-pressed', String(node === button));
         noteTitle.textContent = data.title;
         noteText.textContent = data.text;
-        jump.textContent = kind === 'alternative' ? '回看实际决策点' : '回看对应片段';
+        jump.textContent = rounds[0].example ? '查看原片读数' :
+          (kind === 'alternative' ? '回看实际决策点' : '回看对应片段');
         jump.onclick = () => gotoVideo(data.time ?? exchange.time);
       };
       nodes.push(button);

@@ -1,0 +1,33 @@
+{
+  "frames": 2745,
+  "first": 97.003,
+  "last": 141.986,
+  "pixels": 32900,
+  "area_percent": 1.587,
+  "different_frames": 0,
+  "samples": {
+    "12": 106.323,
+    "15": 106.778,
+    "17": 107.448
+  },
+  "matches": [
+    {
+      "start": 106.256,
+      "value": 12,
+      "end": 106.438,
+      "samples": 12
+    },
+    {
+      "start": 106.762,
+      "value": 15,
+      "end": 107.026,
+      "samples": 17
+    },
+    {
+      "start": 107.236,
+      "value": 17,
+      "end": 108.188,
+      "samples": 59
+    }
+  ]
+}

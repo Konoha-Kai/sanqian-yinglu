@@ -13,11 +13,12 @@
   </style>
   <link rel="stylesheet" href="review-layers.css">
   <link rel="stylesheet" href="review-tree.css">
+  <link rel="stylesheet" href="review-example.css">
 </head>
 <body>
   <header>
     <h1>三千影录 · 决斗场复盘</h1>
-    <p class="muted">下方时间为原视频秒数。点击事件可以跳回录像。</p>
+    <p class="muted" id="intro">下方时间为原视频秒数。点击事件可以跳回录像。</p>
     <nav class="view-links" aria-label="页面内容">
       <a href="#replay">录像和重点出招</a><a href="#timeline">技能甘特图和血条</a><a href="#game-tree">双方博弈树</a>
     </nav>
@@ -26,7 +27,8 @@
   </header>
   <main id="replay">
     <section class="panel" aria-label="录像与证据">
-      <video id="video" controls playsinline preload="metadata" src="replay.mp4"></video>
+      <video id="video" controls playsinline preload="metadata"></video>
+      <div id="samples" hidden></div>
       <div id="detail" class="details" aria-live="polite"></div>
       <div id="sources" class="source muted"></div>
     </section>
@@ -43,7 +45,7 @@
     <div class="rail" id="gantt-scroll"><div id="gantt"></div></div>
     <div id="marker-detail" aria-live="polite"></div>
     <h2>双方血量随时间变化</h2>
-    <p class="muted">纵轴为血条可见填充比例。点曲线可定位到录像同一时间。</p>
+    <p class="muted" id="health-help">纵轴为血条可见填充比例。点曲线可定位到录像同一时间。</p>
     <div class="legend"><span class="hp-a" id="hp-a-label"></span><span class="hp-b" id="hp-b-label"></span></div>
     <div class="rail" id="health-scroll"><canvas id="health" role="img" aria-label="双方血条随时间的折线图"></canvas></div>
   </section>
@@ -58,7 +60,7 @@
     <h2>证据怎么读</h2>
     <p>程序按回合读取血条和图标。颜色变化、倒计时和复核结果各有标记。普攻、换位或派生有时只有回放动作可以核实。</p>
     <p>血条颜色表示可见填充。图标进入冷却提供用招线索，对手随后掉血表示时间关联。控制、打断和每一下伤害的归属需要单独复核。</p>
-    <p><a id="raw-results" href="round-1/results.json">当前回合自动测量</a> · <a href="review-data.json">报告数据 JSON</a></p>
+    <p><a id="raw-results" href="round-1/results.json">当前回合自动测量</a> · <a id="packet" href="round-1/review-input.json">复核输入</a> · <a href="review-data.json">报告数据 JSON</a></p>
   </section>
   <script>
     const rounds = __ROUNDS__;
@@ -76,9 +78,14 @@
       return el;
     }
     function seek(time) {
+      if (rounds[0].example) {
+        window.showSample(time);
+        return;
+      }
       pending = Math.max(0, time - .55);
       if (video.readyState) video.currentTime = pending;
     }
+    if (!rounds[0].example) video.src = 'replay.mp4';
     video.addEventListener('loadedmetadata', () => {
       if (pending !== null) video.currentTime = pending;
     });
@@ -100,12 +107,17 @@
           link.href = ref.url;
         }
       }
-      if (move) seek(item.time);
+      if (move) {
+        seek(item.time);
+        detail.hidden = false;
+      }
     }
     function selectRound(round, button) {
       for (const el of roundButtons.children) el.setAttribute('aria-pressed', String(el === button));
       document.querySelector('#match').textContent = round.match;
       document.querySelector('#raw-results').href = round.resultsPath;
+      document.querySelector('#packet').href = round.example ? 'review-input.json' :
+        round.resultsPath.replace('results.json', 'review-input.json');
       list.replaceChildren();
       for (const item of round.events) {
         const el = append(list, 'button', '', 'event');
@@ -114,10 +126,17 @@
         append(el, 'small', item.summary);
         el.onclick = () => {
           show(round, item, el, true);
-          if (innerWidth <= 850) video.scrollIntoView({block:'nearest'});
+          if (innerWidth <= 850) document.querySelector('.panel').scrollIntoView({block:'nearest'});
         };
       }
-      if (round.events.length) show(round, round.events[0], list.firstElementChild, false);
+      if (round.example) {
+        detail.replaceChildren();
+        window.showSample(round.trees[0].time);
+        append(detail, 'h2', round.trees[0].short);
+        append(detail, 'p', round.trees[0].context);
+        detail.hidden = false;
+      }
+      else if (round.events.length) show(round, round.events[0], list.firstElementChild, false);
       else {
         detail.replaceChildren();
         sources.replaceChildren();
@@ -131,6 +150,7 @@
       button.onclick = () => selectRound(round, button);
     }
   </script>
+  <script src="review-example.js"></script>
   <script src="review-tree.js"></script>
   <script src="review-layers.js"></script>
 </body>

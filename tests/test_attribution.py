@@ -1,5 +1,5 @@
 import unittest
-from attribute_resources import attribute
+from engine.attribute_resources import attribute
 
 def event(slot='一技能',side='A',time=4.5,before='基准色',after='灰暗',eid='R1'):
  return dict(type='表盘变化',id=eid,slot=slot,side=side,start=time,before=before,after=after)
